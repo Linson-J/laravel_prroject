@@ -1,0 +1,145 @@
+body {
+    background: linear-gradient(to right, #f3e5f5, #ede7f6);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.carousel-list {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(106, 27, 154, 0.2);
+    animation: fadeIn 0.8s ease-in;
+}
+
+.carousel-list h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #6a1b9a;
+    margin-bottom: 30px;
+}
+
+.alert {
+    background-color: #e1bee7;
+    color: #4a148c;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.carousel-item-box {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carousel-item-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(106, 27, 154, 0.2);
+}
+
+.carousel-item-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-item-box h3 {
+    font-size: 1.5rem;
+    color: #4a148c;
+    margin-bottom: 10px;
+}
+
+.carousel-item-box p {
+    font-size: 1rem;
+    color: #6a1b9a;
+    margin-bottom: 15px;
+}
+
+.carousel-item-box a,
+.carousel-item-box button {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.carousel-item-box a {
+    background-color: #ba68c8;
+    color: white;
+}
+
+.carousel-item-box a:hover {
+    background-color: #9c27b0;
+}
+
+.carousel-item-box button {
+    background-color: #f06292;
+    color: white;
+}
+
+.carousel-item-box button:hover {
+    background-color: #e91e63;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/*plus icon for adding authors*/
+.floating-plus {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #6a0dad, #8a2be2);
+    color: #fff;
+    font-size: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 16px rgba(106, 13, 173, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 999;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.floating-plus:hover {
+    transform: scale(1.15) rotate(90deg);
+    box-shadow: 0 12px 24px rgba(106, 13, 173, 0.5);
+    background: linear-gradient(135deg, #8a2be2, #6a0dad);
+}
+.logout-btn {
+    background-color: #ef5350;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #d32f2f;
+}
